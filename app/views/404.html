@@ -1,0 +1,18 @@
+
+{% extends "base.html" %}
+
+{% block title %}404 - Halaman Tidak Ditemukan{% endblock %}
+
+{% block content %}
+
+<div class="error-page">
+    <h1>404</h1>
+    <h2>Halaman Tidak Ditemukan</h2>
+    <p>Maaf, halaman atau tugas yang kamu cari tidak tersedia.</p>
+
+    <a href="{{ url_for('tasks.index') }}">
+        Kembali ke halaman utama
+    </a>
+</div>
+
+{% endblock %}
